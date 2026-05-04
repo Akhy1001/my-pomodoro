@@ -1,0 +1,12 @@
+# Xcode user data
+*.xcuserdata/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+
+# Build
+build/
+DerivedData/
+
+# OS
+.DS_Store
